@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Local env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+cacert.pem
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
+.inventory*_cache.json
+.inventory*_state.json
+
+# Spreadsheets and local business data
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# Build outputs
+build/
+dist/
+release/
+artifacts/
+coverage/
+
+# Logs and temp
+logs/
+Temp/
+tmp/
+*.log
+salidas/
+
+# OS
+Thumbs.db
+.DS_Store
